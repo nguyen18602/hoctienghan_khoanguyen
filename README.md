@@ -10,7 +10,7 @@ Mở web: https://nguyen18602.github.io/hoctienghan_khoanguyen/
 - **Ngữ pháp**: 80 điểm ngữ pháp có công thức, ví dụ và câu luyện.
 - **Luyện nói**: nhại theo hội thoại có chấm phát âm, trả lời câu hỏi có bài mẫu (dùng Chrome hoặc Edge, cho phép micro).
 - **Thi thử**: đề TOPIK I và TOPIK II tự soạn theo dạng đề thật.
-- **Seoul**: 70 bài bám theo giáo trình 서울대 한국어 1A–4B (đúng chủ đề và ngữ pháp từng bài), từ vựng, ví dụ và hội thoại tự soạn, nút tìm file nghe trên YouTube, ôn ngữ pháp và đánh dấu bài đã học.
+- **Seoul**: 70 bài bám theo giáo trình 서울대 한국어 1A–4B (đúng chủ đề và ngữ pháp từng bài), khoảng 16 từ mỗi bài, ngữ pháp có cách chia và 2 ví dụ, 4 dạng luyện nghe (nghe từ, nghe câu, nghe hội thoại, nghe chép), nút tìm file nghe trên YouTube, ôn ngữ pháp và đánh dấu bài đã học.
 
 Giọng đọc dùng giọng tiếng Hàn có sẵn trên máy. Giọng tự nhiên nhất: Microsoft Edge với "SunHi Online (Natural)".
 
