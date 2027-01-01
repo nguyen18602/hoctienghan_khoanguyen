@@ -4,119 +4,186 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Học tiếng Hàn mỗi ngày</title>
-<meta name="theme-color" content="#0047a0">
+<meta name="theme-color" content="#2457d6">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Học Hàn">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230047a0'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'%3E한%3C/text%3E%3C/svg%3E">
-<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230047a0'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'%3E한%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232457d6'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'%3E한%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%232457d6'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'%3E한%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: calm, friendly study notebook, one task at a time
-   IDEA: a Korean 원고지 manuscript sheet you fill in daily
-   PICTURE: today's card itself, sitting on grid paper
-   COLOUR and TYPE: white sheet, ink, taegeuk blue lead, red for mistakes; Be Vietnam Pro + Noto Sans KR
-   LAYOUT: one centred column, view tabs, step tabs, card, controls */
-:root{color-scheme:light dark;--bg:light-dark(#f4f6fa,#0d1220);--sheet:light-dark(#ffffff,#161d30);--ink:light-dark(#151a26,#eef1f7);--soft:light-dark(#5a6275,#a3abbe);--line:light-dark(#dde3ee,#2a3450);--grid:light-dark(#e8eef8,#1e2740);--blue:light-dark(#0047a0,#7fb0ff);--blueBg:light-dark(#e6eefa,#1b2a4d);--red:light-dark(#cd2e3a,#ff8a92);--redBg:light-dark(#fdecee,#45202a);--ok:light-dark(#127a4a,#6fd8a4);--okBg:light-dark(#e5f5ec,#173d2c)}
+/* VOICE: bright, friendly study app, each screen one clear job
+   IDEA: a travel map through Korea: topics are stops on a winding road
+   PICTURE: Seoul skyline hero with Namsan tower and hanok roof, then the road map of topics
+   COLOUR and TYPE: royal blue lead, each topic its own hue tile, coral for mistakes; Be Vietnam Pro + Noto Sans KR
+   LAYOUT: one 880px column: header, tabs, hero, step cards, road map; lessons open in a focused panel */
+:root{color-scheme:light dark;--bg:light-dark(#f3f5fb,#0c1120);--card:light-dark(#ffffff,#151c30);--ink:light-dark(#141a2b,#eef1f8);--soft:light-dark(#5b6479,#a4acc0);--line:light-dark(#e1e6f0,#28324c);--grid:light-dark(#eef2fa,#1b2440);--blue:light-dark(#2457d6,#8fb0ff);--blueBg:light-dark(#e7eefe,#1a2850);--red:light-dark(#d8432f,#ff9a87);--redBg:light-dark(#fdebe7,#472219);--ok:light-dark(#168a55,#6fd8a4);--okBg:light-dark(#e3f6ec,#15392a);--sky:light-dark(#dfeaff,#18244a);--sky2:light-dark(#f4e9ff,#221b44)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
 .kr{font-family:"Noto Sans KR","Be Vietnam Pro",sans-serif}
-button,select{font:inherit;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--sheet);color:var(--ink);cursor:pointer}
-button:hover{border-color:var(--blue)}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-button.pri{background:var(--blue);border-color:var(--blue);color:light-dark(#fff,#0d1220);font-weight:500}
+button,select{font:inherit;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--blue)}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+button.pri{background:var(--blue);border-color:var(--blue);color:light-dark(#fff,#0c1120);font-weight:700}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.h0{--c:light-dark(#2457d6,#8fb0ff);--cb:light-dark(#e7eefe,#1a2850)}.h1{--c:light-dark(#d8532f,#ff9d7f);--cb:light-dark(#fdece6,#44241b)}.h2{--c:light-dark(#0c8a75,#5fd6c0);--cb:light-dark(#e0f5f0,#123a33)}.h3{--c:light-dark(#b06d06,#f5c063);--cb:light-dark(#fdf1d9,#3d2e12)}.h4{--c:light-dark(#6b47d6,#b9a3ff);--cb:light-dark(#efeafe,#2c2350)}.h5{--c:light-dark(#c4366f,#ff92bd);--cb:light-dark(#fde7f0,#46202f)}.h6{--c:light-dark(#3c861c,#9bd67a);--cb:light-dark(#eaf6e0,#22381a)}.h7{--c:light-dark(#0a7bae,#7fd0f5);--cb:light-dark(#e1f3fb,#143547)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <style>
-.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}
-header{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:16px}
-h1{font-size:clamp(26px,5vw,34px);line-height:1.1;margin:0;font-weight:700;text-wrap:balance}
-.sub{color:var(--soft);font-size:14px;margin:4px 0 0}
-.streak{display:flex;align-items:center;gap:10px;background:var(--sheet);border:1px solid var(--line);border-radius:12px;padding:8px 14px}
-.streak b{font-size:24px;color:var(--red);line-height:1}
-.streak span{font-size:13px;color:var(--soft);line-height:1.3}
-.views{display:flex;gap:4px;background:var(--sheet);border:1px solid var(--line);border-radius:12px;padding:4px;margin-bottom:12px}
-.views a{flex:1;text-align:center;padding:10px 8px;border-radius:9px;color:var(--soft);text-decoration:none;font-weight:500;min-height:44px}
-.views a.on{background:var(--blue);color:light-dark(#fff,#0d1220)}
-.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:12px}
-.tab{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:left;padding:8px 12px;font-size:14px;line-height:1.3}
-.tab small{color:var(--soft);font-size:13px}
-.tab.on{border-color:var(--blue);background:var(--blueBg)}
-.tab.done small{color:var(--ok)}
-@media(max-width:520px){.tab small{display:none}.tab{align-items:center;text-align:center;padding:6px}}
+.wrap{max-width:880px;margin:0 auto;padding:18px 16px 56px}
+.top{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.logo{width:44px;height:44px;border-radius:12px;background:var(--blue);color:light-dark(#fff,#0c1120);display:grid;place-items:center;font:700 24px "Noto Sans KR",sans-serif;flex:none}
+.top h1{font-size:20px;line-height:1.2;margin:0;font-weight:800}
+.top p{margin:0;font-size:13px;color:var(--soft)}
+.fire{margin-left:auto;display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 8px;font-size:13px;color:var(--soft);white-space:nowrap}
+.fire b{font-size:20px;color:var(--red);line-height:1}
+.fire span.dot{width:30px;height:30px;border-radius:50%;background:var(--redBg);color:var(--red);display:grid;place-items:center}
+.views{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px;margin-bottom:18px}
+.views a{display:flex;align-items:center;justify-content:center;gap:8px;padding:10px 6px;border-radius:11px;color:var(--soft);text-decoration:none;font-weight:700;min-height:46px}
+.views a.on{background:var(--blue);color:light-dark(#fff,#0c1120)}
+@media(max-width:480px){.views a svg{display:none}.top p{display:none}}
 </style>
 <div class="wrap">
-<header>
-<div><h1>Học tiếng Hàn mỗi ngày</h1><p class="sub" id="today"></p></div>
-<div class="streak"><b id="streak">0</b><span>ngày liên tiếp<br><span id="best">Kỷ lục 0</span></span></div>
-</header>
-<nav class="views" aria-label="Chế độ học">
-<a href="#hom-nay" data-v="hom-nay">Hôm nay</a><a href="#tu-vung" data-v="tu-vung">Từ vựng</a><a href="#ngu-phap" data-v="ngu-phap">Ngữ pháp</a>
-</nav>
-<nav class="tabs" id="tabs" aria-label="Các bước hôm nay"></nav>
+<div class="top"><div class="logo" aria-hidden="true">한</div><div><h1>Học tiếng Hàn mỗi ngày</h1><p id="today"></p></div><div class="fire"><span class="dot" id="fireIco"></span><b id="streak">0</b><span>ngày<br><span id="best">kỷ lục 0</span></span></div></div>
+<nav class="views" id="views" aria-label="Chế độ học"></nav>
 
 <style>
-.sheet{border:1px solid var(--line);border-radius:16px;padding:clamp(12px,3vw,24px);background-color:var(--sheet);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px;background-position:-1px -1px}
-.inner{background:var(--sheet);border-radius:12px;padding:clamp(16px,4vw,24px);border:1px solid var(--line)}
-.meta{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--soft);margin-bottom:12px;gap:8px;flex-wrap:wrap}
-.bar{height:6px;background:var(--grid);border-radius:3px;margin-bottom:16px;overflow:hidden}.bar i{display:block;height:100%;background:var(--blue);transition:width .3s}
-.big{font-size:clamp(36px,9vw,60px);font-weight:700;text-align:center;line-height:1.15;margin:8px 0}
-.flip{cursor:pointer;min-height:220px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border-radius:12px;transition:background .2s}
-.flip:hover{background:var(--blueBg)}
-.hv{color:var(--blue);font-size:15px;margin:0}.vi{font-size:22px;font-weight:500;margin:2px 0 0}
+.hero{border-radius:22px;overflow:hidden;background:linear-gradient(160deg,var(--sky),var(--sky2));display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;margin-bottom:18px;border:1px solid var(--line)}
+.hero .txt{padding:clamp(18px,4vw,32px)}
+.hero h2{font-size:clamp(26px,4.6vw,38px);line-height:1.08;margin:0 0 8px;font-weight:800;text-wrap:balance}
+.hero p{margin:0 0 16px;color:var(--soft)}
+.hero .pic{align-self:end;height:100%;min-height:210px;position:relative}
+.hero .pic svg{position:absolute;inset:0;width:100%;height:100%}
+.ring{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.ring svg{width:64px;height:64px;flex:none}
+.ring b{font-size:15px}.ring span{display:block;font-size:13px;color:var(--soft)}
+@media(max-width:640px){.hero{grid-template-columns:1fr}.hero .pic{min-height:170px;order:-1}}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:26px}
+@media(max-width:700px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.step{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:14px;border-radius:18px;text-align:left;min-height:140px;border:1px solid var(--line);background:var(--card);position:relative}
+.step:hover{border-color:var(--c)}
+.step .ic{width:46px;height:46px;border-radius:14px;background:var(--cb);color:var(--c);display:grid;place-items:center}
+.step b{font-size:16px;line-height:1.2}.step small{color:var(--soft);font-size:13px;line-height:1.35}
+.step .st{position:absolute;top:12px;right:12px;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--grid);color:var(--soft)}
+.step.done .st{background:var(--okBg);color:var(--ok)}
+.step.next{border:2px solid var(--c)}.step.next .st{background:var(--c);color:var(--card)}
+.sec{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:0 0 12px}
+.sec h3{font-size:22px;margin:0;font-weight:800}.sec span{font-size:13px;color:var(--soft)}
+</style>
+<main id="app" aria-live="polite"><p>Đang tải bài học…</p></main>
+
+<style>
+.road{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 12px;padding:8px 0 4px}
+@media(max-width:560px){.road{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stop{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;border:0;background:none;padding:6px;min-height:auto}
+.stop:hover{border:0}.stop:hover .node{transform:translateY(-2px)}
+.node{width:76px;height:76px;border-radius:50%;background:var(--cb);color:var(--c);display:grid;place-items:center;border:3px solid var(--card);box-shadow:0 0 0 2px var(--c);position:relative;transition:transform .2s}
+.node svg.i{width:34px;height:34px}
+.stop.cur .node{box-shadow:0 0 0 3px var(--c),0 0 0 9px var(--cb);animation:pulse 2.2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 3px var(--c),0 0 0 14px transparent}}
+.stop.done .node::after{content:"✓";position:absolute;right:-4px;bottom:-2px;width:24px;height:24px;border-radius:50%;background:var(--ok);color:var(--card);font-size:14px;font-weight:800;display:grid;place-items:center}
+.stop b{font-size:14px;line-height:1.25;font-weight:700}
+.stop small{font-size:12px;color:var(--soft)}
+.lvh{grid-column:1/-1;display:flex;align-items:center;gap:10px;font-weight:800;color:var(--soft);font-size:14px}
+.lvh::after{content:"";flex:1;height:2px;background:repeating-linear-gradient(90deg,var(--line) 0 8px,transparent 8px 14px)}
+</style>
+
+<style>
+.panel-h{display:flex;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.back{min-height:40px;padding:0 12px;font-size:14px}
+.panel-h .ic{width:52px;height:52px;border-radius:16px;background:var(--cb);color:var(--c);display:grid;place-items:center;flex:none}
+.panel-h h2{margin:0;font-size:24px;line-height:1.15;font-weight:800}
+.panel-h p{margin:0;font-size:13px;color:var(--soft)}
+.sheet{border-radius:22px;padding:clamp(10px,2.5vw,20px);background-color:var(--cb);background-image:linear-gradient(color-mix(in srgb,var(--c) 10%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--c) 10%,transparent) 1px,transparent 1px);background-size:26px 26px}
+.inner{background:var(--card);border-radius:16px;padding:clamp(16px,4vw,28px);border:1px solid var(--line)}
+.meta{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--soft);margin-bottom:10px;gap:8px;flex-wrap:wrap}
+.bar{height:8px;background:var(--grid);border-radius:4px;margin-bottom:18px;overflow:hidden}.bar i{display:block;height:100%;background:var(--c,var(--blue));border-radius:4px;transition:width .3s}
+.big{font-size:clamp(38px,9vw,64px);font-weight:700;text-align:center;line-height:1.15;margin:6px 0}
+.flip{cursor:pointer;min-height:240px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;text-align:center;border-radius:16px;border:2px dashed var(--line);transition:background .2s,border-color .2s}
+.flip:hover{border-color:var(--c)}
+.flip.on{background:var(--cb);border-style:solid;border-color:var(--c)}
+.tico{width:56px;height:56px;border-radius:16px;background:var(--cb);color:var(--c);display:grid;place-items:center;margin-bottom:4px}
+.flip.on .tico{background:var(--card)}
+.hvc{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--card);color:var(--c);margin:0}
+.vi{font-size:24px;font-weight:700;margin:2px 0 0}
 .hint{font-size:13px;color:var(--soft);margin:6px 0 0}
 .row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:16px}
-.row button{flex:1 1 140px}
-.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:16px}
-.opts button{min-height:52px;padding:6px 10px}
+.row button{flex:1 1 140px;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.no{background:var(--redBg);border-color:transparent;color:var(--red);font-weight:700}
+.yes{background:var(--okBg);border-color:transparent;color:var(--ok);font-weight:700}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.opts button{min-height:56px;padding:6px 10px;font-weight:500}
 .right{background:var(--okBg)!important;border-color:var(--ok)!important;color:var(--ok)!important}
 .wrong{background:var(--redBg)!important;border-color:var(--red)!important;color:var(--red)!important}
 .fb{text-align:center;min-height:24px;margin:12px 0 0;font-size:15px}
-.play{width:96px;height:96px;border-radius:50%;display:block;margin:8px auto}
-input{font:inherit;font-size:20px;width:100%;min-height:52px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--sheet);color:var(--ink)}
-.err{color:var(--red);font-size:13px;min-height:18px;margin:6px 0 0}
+.play{width:108px;height:108px;border-radius:50%;display:grid;place-items:center;margin:8px auto;background:var(--c);border:0;color:var(--card);box-shadow:0 0 0 10px var(--cb)}
+.play svg.i{width:40px;height:40px}
+input{font:inherit;font-size:22px;width:100%;min-height:56px;padding:0 16px;border:2px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);text-align:center}
+input:focus{border-color:var(--c)}
+.err{color:var(--red);font-size:13px;min-height:18px;margin:6px 0 0;text-align:center}
+.done-hero{text-align:center;padding:10px 0}
 .chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:10px}
-.chip{padding:4px 10px;min-height:36px;border-radius:8px;background:var(--redBg);color:var(--red);border-color:transparent;font-size:15px}
-.topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px}
-.topic{text-align:left;padding:12px 14px;min-height:84px;display:flex;flex-direction:column;justify-content:space-between;gap:6px}
-.topic b{font-weight:500;line-height:1.3}
-.topic small{color:var(--soft);font-size:13px;display:flex;justify-content:space-between;gap:6px;width:100%}
-.lv{display:inline-block;font-size:12px;padding:1px 8px;border-radius:6px;background:var(--blueBg);color:var(--blue)}
-.mini{height:4px;background:var(--grid);border-radius:2px;overflow:hidden;width:100%}.mini i{display:block;height:100%;background:var(--ok)}
-.wl{list-style:none;margin:12px 0 0;padding:0}
-.wl li{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,1.2fr);gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
-.wl li:last-child{border:0}
-.wl .sp{width:40px;min-height:40px;padding:0;border-radius:50%;font-size:13px}
-.wl .k{font-size:19px;font-weight:500}.wl .m{font-size:15px}.wl .m small{display:block;color:var(--blue);font-size:13px}
-.wl li.weak .k{color:var(--red)}
-.gl details{border-bottom:1px solid var(--line);padding:4px 0}.gl details:last-child{border:0}
-.gl summary{cursor:pointer;padding:10px 0;display:flex;gap:10px;align-items:baseline;list-style:none;min-height:44px}
-.gl summary::-webkit-details-marker{display:none}
-.gl summary .n{color:var(--soft);font-size:13px;width:24px;flex:none}
-.gl summary .pt{font-size:18px;font-weight:500}.gl summary .mn{color:var(--soft);font-size:14px}
-.g .pt{font-size:clamp(22px,5vw,28px);font-weight:700;margin:0}
-.g .mn{font-size:17px;margin:2px 0 10px}
-.g .rule{background:var(--blueBg);border-radius:10px;padding:10px 14px;font-size:15px;margin:0 0 12px;line-height:1.6}
-.ex{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
-.ex .sp{width:40px;min-height:40px;padding:0;border-radius:50%;font-size:13px}
-.ex p{margin:0}.ex .k{font-size:18px;font-weight:500}.ex .v{font-size:14px;color:var(--soft)}
-.gq{margin-top:14px;padding-top:12px;border-top:2px dashed var(--line)}
-.gq .q{font-size:19px;text-align:center;margin:0}
+.chip{padding:4px 12px;min-height:36px;border-radius:999px;background:var(--redBg);color:var(--red);border-color:transparent;font-size:15px}
 </style>
-<main class="sheet"><div class="inner" id="stage" aria-live="polite"><p class="hint">Đang chuẩn bị bài học…</p></div></main>
 
 <style>
-.set{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px;font-size:14px;color:var(--soft)}
-.set input[type=range]{width:140px;min-height:auto;padding:0;border:0;accent-color:var(--blue)}
-.set select{font-size:16px;padding:0 10px;max-width:260px}
+.topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.topic{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;align-items:center;text-align:left;padding:12px;min-height:84px;border-radius:18px}
+.topic:hover{border-color:var(--c)}
+.topic .ic{width:52px;height:52px;border-radius:15px;background:var(--cb);color:var(--c);display:grid;place-items:center}
+.topic b{display:block;font-size:15px;line-height:1.25}
+.topic small{display:flex;justify-content:space-between;color:var(--soft);font-size:12px;margin:4px 0}
+.mini{height:5px;background:var(--grid);border-radius:3px;overflow:hidden}.mini i{display:block;height:100%;background:var(--c)}
+.lv{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--blueBg);color:var(--blue)}
+.lv.l2{background:light-dark(#efeafe,#2c2350);color:light-dark(#6b47d6,#b9a3ff)}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin-top:14px}
+.word{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:12px 14px;border-radius:16px;min-height:96px;position:relative;border:1px solid var(--line);background:var(--card)}
+.word:hover{border-color:var(--c);background:var(--cb)}
+.word .k{font-size:22px;font-weight:700}
+.word .m{font-size:14px}
+.word .h{font-size:12px;font-weight:700;color:var(--c)}
+.word .sp{position:absolute;top:10px;right:10px;color:var(--c)}
+.word .sp svg.i{width:20px;height:20px}
+.word.weak{border-color:var(--red)}.word.weak .k{color:var(--red)}
+</style>
+
+<style>
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.filters button{min-height:38px;border-radius:999px;font-size:14px;font-weight:700}
+.filters button.on{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.gl{display:grid;gap:10px}
+.gl details{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.gl details[open]{border-color:var(--c)}
+.gl summary{cursor:pointer;padding:12px 14px;display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;list-style:none;min-height:64px}
+.gl summary::-webkit-details-marker{display:none}
+.gl .num{width:44px;height:44px;border-radius:13px;background:var(--cb);color:var(--c);display:grid;place-items:center;font-weight:800}
+.gl .pt{font-size:18px;font-weight:700;display:block;line-height:1.3}.gl .mn{font-size:14px;color:var(--soft)}
+.gl .body{padding:0 14px 16px}
+.fx{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:4px 0 12px}
+.fx span{padding:8px 14px;border-radius:12px;font-weight:700;font-size:17px}
+.fx .a{background:var(--grid);color:var(--ink)}.fx .b{background:var(--c);color:var(--card)}.fx .plus{padding:0;color:var(--soft)}
+.rule{background:var(--cb);border-radius:14px;padding:12px 14px;font-size:15px;margin:0 0 12px;line-height:1.65}
+.ex{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.ex .sp{width:42px;min-height:42px;padding:0;border-radius:50%;display:grid;place-items:center;color:var(--c);background:var(--cb);border:0}
+.ex .sp svg.i{width:20px;height:20px}
+.ex p{margin:0}.ex .k{font-size:18px;font-weight:500}.ex .v{font-size:14px;color:var(--soft)}
+.gq{margin-top:14px;padding:14px;border-radius:16px;background:var(--grid)}
+.gq .q{font-size:20px;text-align:center;margin:0;font-weight:500}
+.gq .opts button{background:var(--card)}
+</style>
+
+<style>
+.set{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:28px;padding:14px;border-radius:16px;background:var(--card);border:1px solid var(--line);font-size:14px;color:var(--soft)}
+.set input[type=range]{width:130px;min-height:auto;padding:0;border:0;accent-color:var(--blue)}
+.set select{font-size:16px;padding:0 10px;max-width:240px}
 .note{font-size:13px;color:var(--soft);margin:10px 0 0}
 .note ul{margin:8px 0 0;padding-left:20px;line-height:1.7}
 </style>
 <div class="set">
-<label for="vsel">Giọng</label><select id="vsel"></select><button id="vtest">Thử giọng</button>
+<label for="vsel">Giọng đọc</label><select id="vsel"></select><button id="vtest">Thử giọng</button>
 <label for="rate">Tốc độ</label><input type="range" id="rate" min="0.5" max="1.2" step="0.1" value="0.9"><span id="rateOut">0.9×</span>
 </div>
 <p class="note" id="voiceNote"></p>
@@ -127,7 +194,7 @@ input{font:inherit;font-size:20px;width:100%;min-height:52px;padding:0 14px;bord
 <li>iPhone/iPad: Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Hàn → tải Yuna (Nâng cao hoặc Cao cấp), rồi mở lại web.</li>
 <li>Android: Cài đặt → Chuyển văn bản thành giọng nói → Công cụ của Google → tải dữ liệu giọng tiếng Hàn.</li>
 </ul></details>
-<p class="note">Từ vựng xếp theo chủ đề sơ cấp 1–2, đi dần từ dễ đến khó. Mỗi ngày gồm 10 từ (ưu tiên từ bạn chưa nhớ), 1 điểm ngữ pháp, 5 câu nghe và 3 câu viết. Tiến độ chỉ lưu trên trình duyệt này. <button id="reset" style="min-height:36px;font-size:13px;padding:0 10px;margin-left:4px">Làm lại bài hôm nay</button></p>
+<p class="note">Tiến độ chỉ lưu trên trình duyệt này. <button id="reset" style="min-height:34px;font-size:13px;padding:0 10px;margin-left:4px">Làm lại bài hôm nay</button></p>
 </div>
 
 <script>
@@ -181,6 +248,34 @@ const G=[
 [2,'-(으)ㄹ 때','khi…','Patchim + 을 때, không patchim + ㄹ 때. Quá khứ: -았/었을 때.',[['시간이 있을 때 영화를 봐요.','Khi có thời gian tôi xem phim.'],['어렸을 때 부산에 살았어요.','Hồi nhỏ tôi sống ở Busan.']],['Khi có thời gian: 시간이 있___ 때',['을','ㄹ','는'],0,'있 có patchim nên + 을 때.']],
 [2,'-기 전에 / -(으)ㄴ 후에','trước khi / sau khi','-기 전에 gắn thẳng vào gốc. -(으)ㄴ 후에: patchim + 은 후에, không patchim + ㄴ 후에.',[['자기 전에 책을 읽어요.','Trước khi ngủ tôi đọc sách.'],['밥을 먹은 후에 산책해요.','Sau khi ăn cơm tôi đi dạo.']],['Trước khi ngủ: 자___ 전에',['기','은','고'],0,'Trước khi dùng -기 전에.']],
 [2,'Bất quy tắc ㅂ, ㄷ, ㅡ, 르','biến đổi khi gặp nguyên âm','ㅂ → 우: 덥다 → 더워요. ㄷ → ㄹ: 듣다 → 들어요. ㅡ rơi: 바쁘다 → 바빠요. 르 → ㄹㄹ: 모르다 → 몰라요. Ngoại lệ hay gặp: 입다 → 입어요, 받다 → 받아요.',[['날씨가 너무 추워요.','Thời tiết lạnh quá.'],['음악을 들어요.','Tôi nghe nhạc.']],['맵다 → ___',['매워요','맵어요','매와요'],0,'맵다 bất quy tắc ㅂ: ㅂ thành 우, 매우어요 rút gọn thành 매워요.']]];
+const IC={
+t0:'<path d="M4 5h16v11H10l-4 3v-3H4z"/><path d="M9 10h.01M15 10h.01"/><path d="M9.5 13c1.5 1 3.5 1 5 0"/>',
+t1:'<path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10"/>',
+t2:'<path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11z"/><circle cx="12" cy="10" r="2"/>',
+t3:'<path d="M12 3v18M3 12h18M9 6l3-3 3 3M18 9l3 3-3 3"/>',
+t4:'<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>',
+t5:'<path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/>',
+t6:'<path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 11h2a2 2 0 0 1 0 4h-2M8 3v3M12 3v3"/>',
+t7:'<path d="M3 12h18a9 7 0 0 1-18 0z"/><path d="M14 3l-3 7M18 3l-5 7"/>',
+t8:'<path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',
+t9:'<path d="M7 18h10a4 4 0 0 0 0-8 6 6 0 0 0-11 2 3 3 0 0 0 1 6z"/>',
+t10:'<path d="M6 4h12a2 2 0 0 1 2 2v10H4V6a2 2 0 0 1 2-2zM4 11h16M7 16v3M17 16v3M8 13.5h.01M16 13.5h.01"/>',
+t11:'<circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2"/><path d="M15.5 14a5 5 0 0 1 5.5 5"/>',
+t12:'<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',
+t13:'<path d="M7 3h10v18H7zM11 18h2"/>',
+t14:'<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/><path d="M8 12h2l1-2 2 4 1-2h2"/>',
+t15:'<path d="M3 13l18-7-5 14-3-6z"/><path d="M13 14l8-8"/>',
+t16:'<circle cx="12" cy="12" r="8"/><path d="M9 10h.01M15 10h.01M8.5 14a4.5 4.5 0 0 0 7 0"/>',
+card:'<path d="M6 4h12v16H6zM9 9h6M9 13h4"/>',
+gram:'<path d="M4 7h6V5a2 2 0 0 1 4 0v2h6v6h-2a2 2 0 0 0 0 4h2v4H4z"/>',
+ear:'<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><path d="M4 15h3v5H4zM17 15h3v5h-3z"/>',
+pen:'<path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 7l3 3"/>',
+spk:'<path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/>',
+home:'<path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-5h4v5"/>',
+flame:'<path d="M12 21a6 6 0 0 0 6-6c0-4-3-6-4-10-2 2-3 4-3 6-1-1-2-2-2-4-2 2-3 4-3 8a6 6 0 0 0 6 6z"/>',
+back:'<path d="M15 5l-7 7 7 7"/>',check:'<path d="M5 12l5 5 9-10"/>',x:'<path d="M6 6l12 12M18 6L6 18"/>',flip:'<path d="M4 12a8 8 0 0 1 14-5l2 2M20 12a8 8 0 0 1-14 5l-2-2M20 4v5h-5M4 20v-5h5"/>'};
+const ico=(k,c)=>'<svg class="i'+(c?' '+c:'')+'" viewBox="0 0 24 24" aria-hidden="true">'+(IC[k]||'')+'</svg>';
+const hue=i=>'h'+(i%8);
 
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -193,23 +288,24 @@ const ALL=[];T.forEach((t,ti)=>t[2].forEach(w=>ALL.push({k:w[0],h:w[1],v:w[2],t:
 const BYK={};ALL.forEach(w=>BYK[w.k]=w);
 const KEY='hanmoingay-v2';
 let P={weak:[],streak:0,best:0,last:'',day:'',done:[],ptr:0,g:0,tw:[]};
-try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s)P=Object.assign(P,s);else{const o=JSON.parse(localStorage.getItem('hanmoingay-v1')||'null');if(o){P.streak=o.streak||0;P.best=o.best||0;P.last=o.last||''}}}catch(e){}
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s)P=Object.assign(P,s)}catch(e){}
 P.weak=P.weak.filter(k=>BYK[k]);
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(P))}catch(e){}};
 function rng(seed){return()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 const shuf=(a,r=Math.random)=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 if(P.day!==TODAY){
 if(P.day&&P.done.includes(1))P.g=(P.g+1)%G.length;
-const wk=shuf(P.weak,rng(DAY)).slice(0,4);const fresh=[];
-while(fresh.length<10-wk.length){const w=ALL[P.ptr%ALL.length];P.ptr++;if(!wk.includes(w.k)&&!fresh.includes(w.k))fresh.push(w.k);if(fresh.length>=ALL.length)break}
+const wk=shuf(P.weak,rng(DAY)).slice(0,4);const fresh=[];let guard=0;
+while(fresh.length<10-wk.length&&guard++<ALL.length){const w=ALL[P.ptr%ALL.length];P.ptr++;if(!wk.includes(w.k)&&!fresh.includes(w.k))fresh.push(w.k)}
 P.tw=wk.concat(fresh);P.day=TODAY;P.done=[];save()}
 if(P.last!==TODAY&&P.last!==YEST&&P.streak){P.streak=0;save()}
 const TW=P.tw.map(k=>BYK[k]).filter(Boolean);
-const TG=G[P.g%G.length];
+const TG=G[P.g%G.length];const TGI=P.g%G.length;
 const R=rng(DAY);
 const TL=shuf(TW,R).slice(0,5);
 const TX=shuf(TW.filter(w=>w.k.replace(/[\s?]/g,'').length<=4),R).slice(0,3);
 const weakAdd=k=>{if(!P.weak.includes(k)){P.weak.push(k);save()}};
+const seenIdx=k=>ALL.findIndex(w=>w.k===k);
 
 let rate=0.9,voice=null,KV=[];
 const vScore=x=>{const n=x.name;let s=0;if(/natural|neural/i.test(n))s+=50;if(/online/i.test(n))s+=30;if(/premium|enhanced|고품질/i.test(n))s+=40;if(/google/i.test(n))s+=25;if(/sunhi|injoon|yuna/i.test(n))s+=10;if(/compact|espeak/i.test(n))s-=40;return s};
@@ -224,50 +320,83 @@ $('vsel').onchange=e=>{voice=KV.find(x=>x.name===e.target.value)||voice;try{loca
 $('vtest').onclick=()=>say('안녕하세요. 한국어를 같이 배워요.');
 $('rate').oninput=e=>{rate=+e.target.value;$('rateOut').textContent=rate.toFixed(1)+'×'};
 
-const S=()=>$('stage');
+const A=()=>$('app');const S=()=>$('stage');
 const meta=(a,b,n,t)=>'<div class="meta"><span>'+a+'</span><span>'+b+'</span></div><div class="bar"><i style="width:'+Math.round(n/t*100)+'%"></i></div>';
-const hvLine=w=>w.h?'<p class="hv">Hán Việt: '+esc(w.h)+'</p>':'<p class="hv">Từ thuần Hàn</p>';
+function panel(title,sub,icon,h,back){A().innerHTML='<section class="'+h+'"><div class="panel-h"><button class="back" id="back">'+ico('back')+' Quay lại</button><div class="ic">'+ico(icon)+'</div><div><h2>'+esc(title)+'</h2><p>'+esc(sub)+'</p></div></div><div class="sheet"><div class="inner" id="stage"></div></div></section>';$('back').onclick=back;window.scrollTo(0,0)}
+function bindSay(root){root.querySelectorAll('[data-say]').forEach(b=>b.onclick=e=>{e.preventDefault();e.stopPropagation();say(b.dataset.say)})}
 
-function flash(list,label,onDone){let i=0,f=false;
-function r(){if(i>=list.length){onDone();return}const w=list[i];
-S().innerHTML=meta(label+' · thẻ '+(i+1)+' / '+list.length,esc(T[w.t][0])+(P.weak.includes(w.k)?' · cần ôn lại':''),i,list.length)+
-'<div class="flip" id="card" role="button" tabindex="0" aria-label="Lật thẻ"><div class="big kr">'+esc(w.k)+'</div>'+(f?hvLine(w)+'<p class="vi">'+esc(w.v)+'</p>':'<p class="hint">Đoán nghĩa trước, rồi bấm vào thẻ để lật</p>')+'</div>'+
-'<div class="row"><button id="hear">Nghe</button>'+(f?'<button id="no">Chưa nhớ</button><button class="pri" id="yes">Đã nhớ</button>':'<button class="pri" id="fl">Lật thẻ</button>')+'</div>';
+const VIEWS=[['hom-nay','Hôm nay','home'],['tu-vung','Từ vựng','card'],['ngu-phap','Ngữ pháp','gram']];
+let view='hom-nay';
+function head(){$('streak').textContent=P.streak;$('best').textContent='kỷ lục '+P.best;$('fireIco').innerHTML=ico('flame');
+$('today').textContent=now.toLocaleDateString('vi-VN',{weekday:'long',day:'numeric',month:'long'});
+$('views').innerHTML=VIEWS.map(v=>'<a href="#'+v[0]+'" class="'+(view===v[0]?'on':'')+'">'+ico(v[2])+v[1]+'</a>').join('')}
+
+const STEPS=[['Từ vựng','card',0],['Ngữ pháp','gram',4],['Nghe','ear',2],['Viết','pen',1]];
+const stepSub=i=>[TW.length+' thẻ từ mới và ôn lại','Điểm '+(TGI+1)+': '+TG[1],TL.length+' câu nghe chọn nghĩa',TX.length+' từ gõ lại bằng tiếng Hàn'][i];
+function finish(i){if(!P.done.includes(i))P.done.push(i);
+if(P.done.length===4&&P.last!==TODAY){P.streak=(P.last===YEST?P.streak:0)+1;P.best=Math.max(P.best,P.streak);P.last=TODAY}
+save();head();const nx=[0,1,2,3].find(k=>!P.done.includes(k));if(nx===undefined)celebrate();else runStep(nx)}
+
+function heroPic(){return '<svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMax slice" aria-hidden="true">'+
+'<circle cx="300" cy="70" r="34" fill="#ffcf5c"/>'+
+'<path d="M0 190 C70 120 140 150 200 120 C260 90 330 130 400 100 V240 H0z" fill="#7fb38f" opacity=".55"/>'+
+'<path d="M0 210 C90 170 170 190 240 165 C300 145 350 160 400 150 V240 H0z" fill="#4f9a6b" opacity=".7"/>'+
+'<g stroke="#3a4a7a" stroke-width="3" fill="#eef3ff"><path d="M262 122 V58" fill="none"/><rect x="252" y="62" width="20" height="14" rx="4"/><rect x="256" y="96" width="12" height="10" rx="3"/></g>'+
+'<path d="M262 58 V38" stroke="#d8532f" stroke-width="2.5"/>'+
+'<g transform="translate(120 150)"><path d="M-14 30 Q40 6 94 30 L86 34 Q40 16 -6 34z" fill="#2b3a67"/><rect x="4" y="34" width="72" height="40" fill="#f6e8cf"/><rect x="14" y="44" width="14" height="30" fill="#b05a3c"/><rect x="38" y="44" width="28" height="16" fill="#fff" stroke="#b05a3c" stroke-width="2"/><path d="M-4 74 H84" stroke="#6b4a33" stroke-width="4"/></g>'+
+'<g fill="#fff" opacity=".9"><ellipse cx="90" cy="50" rx="26" ry="9"/><ellipse cx="110" cy="44" rx="18" ry="10"/><ellipse cx="350" cy="130" rx="20" ry="7"/></g>'+
+'<g transform="translate(262 182)"><rect x="-24" y="-6" width="48" height="38" rx="8" fill="#2457d6"/><text x="0" y="22" text-anchor="middle" font-size="26" font-weight="700" fill="#fff" font-family="Noto Sans KR,sans-serif">한</text></g>'+
+'</svg>'}
+
+function home(){head();const d=P.done.length,pct=d/4,C=2*Math.PI*26;
+const nx=[0,1,2,3].find(k=>!P.done.includes(k));
+const curT=ALL[Math.max(0,Math.min(ALL.length-1,P.ptr-1))].t;
+A().innerHTML='<section class="hero"><div class="txt"><h2>'+(d===4?'Hôm nay xong rồi, 수고했어요!':d?'Cố lên, còn '+(4-d)+' bước nữa':'안녕하세요! Sẵn sàng học chưa?')+'</h2><p>'+(d===4?'Quay lại ngày mai để giữ chuỗi ngày học nhé.':'Mỗi ngày khoảng 15 phút: từ vựng, ngữ pháp, nghe và viết.')+'</p>'+
+'<div class="ring"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" fill="none" stroke="var(--line)" stroke-width="7"/><circle cx="32" cy="32" r="26" fill="none" stroke="var(--ok)" stroke-width="7" stroke-linecap="'+(d?'round':'butt')+'" stroke-dasharray="'+(C*pct).toFixed(1)+' '+C.toFixed(1)+'" transform="rotate(-90 32 32)"/><text x="32" y="37" text-anchor="middle" font-size="15" font-weight="800" fill="currentColor">'+d+'/4</text></svg><div><b>Tiến độ hôm nay</b><span>Đang học chủ đề: '+esc(T[curT][0])+'</span></div></div>'+
+(nx!==undefined?'<button class="pri" id="go">'+(d?'Học tiếp':'Bắt đầu học')+' →</button>':'<button id="go">Ôn lại các từ chưa nhớ</button>')+'</div><div class="pic">'+heroPic()+'</div></section>'+
+'<div class="sec"><h3>Bài hôm nay</h3><span>Bấm vào từng phần để học</span></div><div class="steps">'+
+STEPS.map((s,i)=>{const dn=P.done.includes(i);return '<button class="step '+hue(s[2])+(dn?' done':i===nx?' next':'')+'" data-s="'+i+'"><span class="st">'+(dn?'Xong':i===nx?'Tiếp theo':'Bước '+(i+1))+'</span><span class="ic">'+ico(s[1])+'</span><b>'+s[0]+'</b><small>'+esc(stepSub(i))+'</small></button>'}).join('')+'</div>'+
+'<div class="sec"><h3>Lộ trình chủ đề</h3><span>'+T.length+' chặng · '+ALL.length+' từ</span></div><div class="road">'+roadHTML(curT)+'</div>';
+A().querySelectorAll('.step').forEach(b=>b.onclick=()=>runStep(+b.dataset.s));
+A().querySelectorAll('.stop').forEach(b=>b.onclick=()=>{location.hash='tu-vung';setTimeout(()=>topicView(+b.dataset.t),0)});
+$('go').onclick=()=>{if(nx!==undefined)runStep(nx);else reviewWeak()}}
+function roadHTML(curT){let out='',lv=0;T.forEach((t,i)=>{if(t[1]!==lv){lv=t[1];out+='<div class="lvh">Sơ cấp '+lv+'</div>'}
+const n=t[2].length,dn=t[2].filter(w=>seenIdx(w[0])<P.ptr).length;const st=dn===n?'done':i===curT?'cur':'';
+out+='<button class="stop '+hue(i)+' '+st+'" data-t="'+i+'"><span class="node">'+ico('t'+i)+'</span><b>'+esc(t[0])+'</b><small>'+dn+'/'+n+' từ</small></button>'});return out}
+
+function runStep(i){const s=STEPS[i];panel('Bước '+(i+1)+': '+s[0],stepSub(i),s[1],hue(s[2]),home);
+if(i===0)flash(TW,()=>finish(0));else if(i===1){S().innerHTML=gHTML(TG,TGI)+'<div id="gq"></div>';bindSay(S());gQuiz($('gq'),TG,()=>finish(1))}
+else if(i===2)listen();else write()}
+
+function flash(list,onDone){let i=0,f=false;
+function r(){if(i>=list.length){onDone();return}const w=list[i];const h=hue(w.t);
+S().innerHTML='<div class="'+h+'">'+meta('Thẻ '+(i+1)+' / '+list.length,esc(T[w.t][0])+(P.weak.includes(w.k)?' · cần ôn lại':''),i,list.length)+
+'<div class="flip'+(f?' on':'')+'" id="card" role="button" tabindex="0" aria-label="Lật thẻ"><span class="tico">'+ico('t'+w.t)+'</span><div class="big kr">'+esc(w.k)+'</div>'+(f?(w.h?'<p class="hvc">Hán Việt: '+esc(w.h)+'</p>':'<p class="hvc">Từ thuần Hàn</p>')+'<p class="vi">'+esc(w.v)+'</p>':'<p class="hint">Đoán nghĩa trước, rồi bấm vào thẻ để lật</p>')+'</div>'+
+'<div class="row"><button id="hear">'+ico('spk')+' Nghe</button>'+(f?'<button class="no" id="no">'+ico('x')+' Chưa nhớ</button><button class="yes" id="yes">'+ico('check')+' Đã nhớ</button>':'<button class="pri" id="fl">'+ico('flip')+' Lật thẻ</button>')+'</div></div>';
 const flip=()=>{f=true;say(w.k);r()};
 $('card').onclick=flip;$('card').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}};
 $('hear').onclick=()=>say(w.k);
 if(f){$('no').onclick=()=>{weakAdd(w.k);i++;f=false;r()};$('yes').onclick=()=>{P.weak=P.weak.filter(x=>x!==w.k);save();i++;f=false;r()}}else $('fl').onclick=flip}
 r()}
 
-function gHTML(g,num){return '<div class="g"><div class="meta"><span>Ngữ pháp '+(num+1)+' / '+G.length+'</span><span class="lv">Sơ cấp '+g[0]+'</span></div><p class="pt kr">'+esc(g[1])+'</p><p class="mn">'+esc(g[2])+'</p><p class="rule">'+esc(g[3])+'</p>'+
-g[4].map((e,j)=>'<div class="ex"><button class="sp" data-say="'+esc(e[0])+'" aria-label="Nghe ví dụ">Nghe</button><div><p class="k kr">'+esc(e[0])+'</p><p class="v">'+esc(e[1])+'</p></div></div>').join('')+'</div>'}
-function bindSay(root){root.querySelectorAll('[data-say]').forEach(b=>b.onclick=e=>{e.preventDefault();say(b.dataset.say)})}
-function gQuiz(box,g,onDone){const q=g[5];const r2=rng(DAY+q[0].length);const order=shuf(q[1].map((o,i)=>i),r2);let ans=null;
-function r(){box.innerHTML='<div class="gq"><p class="hint" style="text-align:center">Luyện nhanh</p><p class="q kr">'+esc(q[0])+'</p><div class="opts">'+order.map(i=>'<button class="kr '+(ans!==null?(i===q[2]?'right':(i===ans?'wrong':'')):'')+'" data-i="'+i+'">'+esc(q[1][i])+'</button>').join('')+'</div><p class="fb">'+(ans===null?'':(ans===q[2]?'<span style="color:var(--ok)">Chính xác.</span> ':'<span style="color:var(--red)">Chưa đúng.</span> ')+esc(q[3]))+'</p>'+(ans!==null&&onDone?'<div class="row"><button class="pri" id="gok">Xong phần ngữ pháp</button></div>':'')+'</div>';
+function fx(p){if(/^N/.test(p))return '<span class="a">N · danh từ</span><span class="plus">+</span><span class="b kr">'+esc(p.slice(1).trim())+'</span>';
+if(p[0]==='-')return '<span class="a">V / A · gốc từ</span><span class="plus">+</span><span class="b kr">'+esc(p)+'</span>';
+return '<span class="b kr">'+esc(p)+'</span>'}
+function gHTML(g,num){return '<div class="'+hue(g[0]===1?0:4)+'"><div class="meta"><span>Ngữ pháp '+(num+1)+' / '+G.length+'</span><span class="lv'+(g[0]===2?' l2':'')+'">Sơ cấp '+g[0]+'</span></div><p style="font-size:22px;font-weight:800;margin:0 0 6px">'+esc(g[2])+'</p><div class="fx">'+fx(g[1])+'</div><p class="rule">'+esc(g[3])+'</p>'+
+g[4].map(e=>'<div class="ex"><button class="sp" data-say="'+esc(e[0])+'" aria-label="Nghe ví dụ">'+ico('spk')+'</button><div><p class="k kr">'+esc(e[0])+'</p><p class="v">'+esc(e[1])+'</p></div></div>').join('')+'</div>'}
+function gQuiz(box,g,onDone){const q=g[5];const order=shuf(q[1].map((o,i)=>i),rng(DAY+q[0].length));let ans=null;
+function r(){box.innerHTML='<div class="gq"><p class="hint" style="text-align:center;margin:0 0 6px">Luyện nhanh: chọn đáp án đúng</p><p class="q kr">'+esc(q[0])+'</p><div class="opts">'+order.map(i=>'<button class="kr '+(ans!==null?(i===q[2]?'right':(i===ans?'wrong':'')):'')+'" data-i="'+i+'">'+esc(q[1][i])+'</button>').join('')+'</div><p class="fb">'+(ans===null?'':(ans===q[2]?'<b style="color:var(--ok)">Chính xác.</b> ':'<b style="color:var(--red)">Chưa đúng.</b> ')+esc(q[3]))+'</p>'+(ans!==null&&onDone?'<div class="row"><button class="pri" id="gok">Xong phần ngữ pháp →</button></div>':'')+'</div>';
 box.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{if(ans!==null)return;ans=+b.dataset.i;r()});
 if(ans!==null&&onDone)box.querySelector('#gok').onclick=onDone}
 r()}
 
-const STEPS=[['Từ vựng',TW.length+' thẻ'],['Ngữ pháp','1 điểm'],['Nghe','5 câu'],['Viết','3 câu']];
-let view='hom-nay',step=Math.min(P.done.length,4);
-if(step<4){const nx=[0,1,2,3].find(k=>!P.done.includes(k));step=nx===undefined?4:nx}
-function head(){$('streak').textContent=P.streak;$('best').textContent='Kỷ lục '+P.best;
-$('today').textContent=now.toLocaleDateString('vi-VN',{weekday:'long',day:'numeric',month:'long'})+' · '+(P.done.length===4?'Đã hoàn thành bài hôm nay':'Còn '+(4-P.done.length)+' bước');
-document.querySelectorAll('.views a').forEach(a=>a.classList.toggle('on',a.dataset.v===view))}
-function tabs(){const el=$('tabs');if(view!=='hom-nay'){el.style.display='none';return}el.style.display='';
-el.innerHTML=STEPS.map((s,i)=>{const d=P.done.includes(i);return '<button class="tab'+(i===step?' on':'')+(d?' done':'')+'" data-s="'+i+'">'+(i+1)+'. '+s[0]+'<small>'+(d?'Đã xong':s[1])+'</small></button>'}).join('');
-[...el.children].forEach(b=>b.onclick=()=>{step=+b.dataset.s;daily()})}
-function finish(i){if(!P.done.includes(i))P.done.push(i);
-if(P.done.length===4&&P.last!==TODAY){P.streak=(P.last===YEST?P.streak:0)+1;P.best=Math.max(P.best,P.streak);P.last=TODAY}
-save();const nx=[0,1,2,3].find(k=>!P.done.includes(k));step=nx===undefined?4:nx;daily()}
-
 function listen(){let q=0,score=0,ans=null,opts=null;
-function r(){if(q>=TL.length){S().innerHTML='<p class="big">'+score+'/'+TL.length+'</p><p class="fb">'+(score>=4?'Tai nghe tốt đấy.':'Nghe lại thẻ từ vựng rồi thử tiếp nhé.')+'</p><div class="row"><button id="again">Làm lại</button><button class="pri" id="ok">Tiếp tục</button></div>';$('again').onclick=listen;$('ok').onclick=()=>finish(2);return}
+function r(){if(q>=TL.length){S().innerHTML='<div class="done-hero"><p class="big">'+score+'/'+TL.length+'</p><p class="fb">'+(score>=4?'Tai nghe tốt đấy.':'Nghe lại thẻ từ vựng rồi thử tiếp nhé.')+'</p></div><div class="row"><button id="again">Làm lại</button><button class="pri" id="ok">Tiếp tục →</button></div>';$('again').onclick=listen;$('ok').onclick=()=>finish(2);return}
 const w=TL[q];if(!opts){const same=ALL.filter(x=>x.t===w.t&&x.k!==w.k);opts=shuf([w].concat(shuf(same.length>=3?same:ALL.filter(x=>x.k!==w.k)).slice(0,3)))}
-S().innerHTML=meta('Câu '+(q+1)+' / '+TL.length,'Đúng '+score,q,TL.length)+'<p class="hint" style="text-align:center">Bấm nghe, rồi chọn nghĩa đúng</p><button class="play pri" id="pl">Nghe</button>'+
-(ans!==null?'<p class="big kr" style="font-size:34px">'+esc(w.k)+'</p>':'')+
+S().innerHTML=meta('Câu '+(q+1)+' / '+TL.length,'Đúng '+score,q,TL.length)+'<p class="hint" style="text-align:center">Bấm nút tròn để nghe, rồi chọn nghĩa đúng</p><button class="play" id="pl" aria-label="Nghe">'+ico('spk')+'</button>'+
+(ans!==null?'<p class="big kr" style="font-size:36px">'+esc(w.k)+'</p>':'')+
 '<div class="opts">'+opts.map((o,i)=>'<button data-i="'+i+'" class="'+(ans!==null?(o===w?'right':(i===ans?'wrong':'')):'')+'">'+esc(o.v)+'</button>').join('')+'</div>'+
-'<p class="fb">'+(ans===null?'':(opts[ans]===w?'<span style="color:var(--ok)">Chính xác.</span>':'<span style="color:var(--red)">Chưa đúng.</span> '+esc(w.k)+' nghĩa là '+esc(w.v)+'.'))+'</p>'+(ans!==null?'<div class="row"><button class="pri" id="nx">Câu tiếp</button></div>':'');
+'<p class="fb">'+(ans===null?'':(opts[ans]===w?'<b style="color:var(--ok)">Chính xác.</b>':'<b style="color:var(--red)">Chưa đúng.</b> '+esc(w.k)+' nghĩa là '+esc(w.v)+'.'))+'</p>'+(ans!==null?'<div class="row"><button class="pri" id="nx">Câu tiếp →</button></div>':'');
 $('pl').onclick=()=>say(w.k);
 S().querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{if(ans!==null)return;ans=+b.dataset.i;if(opts[ans]===w)score++;else weakAdd(w.k);r()});
 if(ans!==null)$('nx').onclick=()=>{q++;ans=null;opts=null;r()}}
@@ -275,12 +404,12 @@ r()}
 
 const norm=s=>s.replace(/[\s.,!?~]/g,'');
 function write(){let x=0,score=0,res=null,val='';
-function r(){if(x>=TX.length){S().innerHTML='<p class="big">'+score+'/'+TX.length+'</p><p class="fb">Gõ lại từ giúp nhớ chính tả lâu hơn nhiều so với chỉ đọc.</p><div class="row"><button class="pri" id="ok">Hoàn thành hôm nay</button></div>';$('ok').onclick=()=>finish(3);return}
+function r(){if(x>=TX.length){S().innerHTML='<div class="done-hero"><p class="big">'+score+'/'+TX.length+'</p><p class="fb">Gõ lại từ giúp nhớ chính tả lâu hơn nhiều so với chỉ đọc.</p></div><div class="row"><button class="pri" id="ok">Hoàn thành hôm nay →</button></div>';$('ok').onclick=()=>finish(3);return}
 const w=TX[x];
-S().innerHTML=meta('Câu '+(x+1)+' / '+TX.length,'Gõ bằng bàn phím tiếng Hàn',x,TX.length)+'<p class="vi" style="text-align:center;font-size:26px">'+esc(w.v)+'</p><p class="hv" style="text-align:center">'+(w.h?'Gợi ý Hán Việt: '+esc(w.h):'Từ thuần Hàn, '+norm(w.k).length+' âm tiết')+'</p>'+
-'<form id="f" style="margin-top:16px"><label for="ans" class="hint">Viết từ tiếng Hàn</label><input id="ans" class="kr" autocomplete="off" lang="ko" value="'+esc(val)+'" '+(res!==null?'readonly':'')+'><p class="err" id="err"></p>'+
+S().innerHTML=meta('Câu '+(x+1)+' / '+TX.length,'Gõ bằng bàn phím tiếng Hàn',x,TX.length)+'<div style="text-align:center"><span class="tico '+hue(w.t)+'" style="display:inline-grid">'+ico('t'+w.t)+'</span><p class="vi" style="font-size:28px">'+esc(w.v)+'</p><p class="hvc" style="background:var(--grid)">'+(w.h?'Gợi ý Hán Việt: '+esc(w.h):'Từ thuần Hàn, '+norm(w.k).length+' âm tiết')+'</p></div>'+
+'<form id="f" style="margin-top:16px"><label for="ans" class="hint" style="display:block;text-align:center">Viết từ tiếng Hàn</label><input id="ans" class="kr" autocomplete="off" lang="ko" value="'+esc(val)+'" '+(res!==null?'readonly':'')+'><p class="err" id="err"></p>'+
 (res===null?'<div class="row"><button type="button" id="skip">Xem đáp án</button><button class="pri" type="submit">Kiểm tra</button></div>':'')+'</form>'+
-(res!==null?'<p class="fb">'+(res?'<span style="color:var(--ok)">Đúng rồi.</span>':'<span style="color:var(--red)">Đáp án:</span>')+' <span class="kr" style="font-size:24px;font-weight:500">'+esc(w.k)+'</span></p><div class="row"><button id="hear">Nghe</button><button class="pri" id="nx">Câu tiếp</button></div>':'');
+(res!==null?'<p class="fb">'+(res?'<b style="color:var(--ok)">Đúng rồi.</b>':'<b style="color:var(--red)">Đáp án:</b>')+' <span class="kr" style="font-size:26px;font-weight:700">'+esc(w.k)+'</span></p><div class="row"><button id="hear">'+ico('spk')+' Nghe</button><button class="pri" id="nx">Câu tiếp →</button></div>':'');
 const inp=$('ans');
 if(res===null){inp.focus();inp.oninput=()=>{$('err').textContent=''};
 $('f').onsubmit=e=>{e.preventDefault();const v=inp.value.trim();if(!v){$('err').textContent='Hãy gõ câu trả lời trước.';return}val=v;res=norm(v)===norm(w.k);if(res)score++;else weakAdd(w.k);say(w.k);r()};
@@ -288,37 +417,36 @@ $('skip').onclick=()=>{val=inp.value;res=false;weakAdd(w.k);say(w.k);r()}}
 else{$('hear').onclick=()=>say(w.k);$('nx').onclick=()=>{x++;res=null;val='';r()}}}
 r()}
 
-function doneView(){const wk=P.weak.map(k=>BYK[k]).filter(Boolean);
-S().innerHTML='<p class="big kr" style="color:var(--blue)">수고했어요!</p><p class="fb">Bạn đã xong bài hôm nay. Chuỗi hiện tại: '+P.streak+' ngày.</p>'+
+function celebrate(){panel('Hoàn thành bài hôm nay','Chuỗi hiện tại: '+P.streak+' ngày','flame','h1',home);const wk=P.weak.map(k=>BYK[k]).filter(Boolean);
+S().innerHTML='<div class="done-hero"><p class="big kr" style="color:var(--blue)">수고했어요!</p><p class="fb">Bạn đã học xong 4 bước. Hẹn gặp lại ngày mai.</p></div>'+
 (wk.length?'<p class="hint" style="text-align:center;margin-top:16px">Từ cần ôn lại, bấm để nghe:</p><div class="chips">'+wk.map(w=>'<button class="chip kr" data-say="'+esc(w.k)+'">'+esc(w.k)+' · '+esc(w.v)+'</button>').join('')+'</div>':'<p class="hint" style="text-align:center">Không còn từ nào cần ôn. Rất tốt.</p>')+
-'<div class="row"><button id="rv">Ôn lại thẻ hôm nay</button>'+(wk.length?'<button class="pri" id="rw">Ôn các từ chưa nhớ</button>':'')+'</div>';
-bindSay(S());$('rv').onclick=()=>flash(TW,'Ôn lại',doneView);if(wk.length)$('rw').onclick=()=>flash(shuf(wk),'Từ chưa nhớ',doneView)}
+'<div class="row"><button id="hm">'+ico('home')+' Về trang chủ</button>'+(wk.length?'<button class="pri" id="rw">Ôn các từ chưa nhớ</button>':'')+'</div>';
+bindSay(S());$('hm').onclick=home;if(wk.length)$('rw').onclick=reviewWeak}
+function reviewWeak(){const wk=P.weak.map(k=>BYK[k]).filter(Boolean);if(!wk.length){flashTopicList(TW,'Ôn lại thẻ hôm nay','h0',home);return}flashTopicList(shuf(wk),'Ôn các từ chưa nhớ','h1',home)}
+function flashTopicList(list,title,h,back){panel(title,list.length+' thẻ','card',h,back);flash(list,back)}
 
-function daily(){head();tabs();try{speechSynthesis.cancel()}catch(e){}
-if(step===0)flash(TW,'Hôm nay',()=>finish(0));
-else if(step===1){S().innerHTML=gHTML(TG,P.g%G.length)+'<div id="gq"></div>';bindSay(S());gQuiz($('gq'),TG,()=>finish(1))}
-else if(step===2)listen();else if(step===3)write();else doneView()}
-
-function vocabView(){head();tabs();
-const seen=k=>ALL.findIndex(w=>w.k===k)<P.ptr;
-S().innerHTML='<div class="meta"><span>'+T.length+' chủ đề · '+ALL.length+' từ</span><span>Thanh xanh: từ đã gặp trong bài hằng ngày</span></div><div class="topics">'+T.map((t,i)=>{const n=t[2].length,d=t[2].filter(w=>seen(w[0])&&!P.weak.includes(w[0])).length;
-return '<button class="topic" data-t="'+i+'"><b>'+esc(t[0])+'</b><small><span class="lv">Sơ cấp '+t[1]+'</span><span>'+d+'/'+n+'</span></small><span class="mini"><i style="width:'+Math.round(d/n*100)+'%"></i></span></button>'}).join('')+'</div>';
-S().querySelectorAll('.topic').forEach(b=>b.onclick=()=>topicView(+b.dataset.t))}
-function topicView(i){const t=T[i];const list=ALL.filter(w=>w.t===i);
-S().innerHTML='<div class="meta"><button id="back" style="min-height:36px;padding:0 12px">← Tất cả chủ đề</button><span class="lv">Sơ cấp '+t[1]+'</span></div><p class="pt" style="font-size:24px;font-weight:700;margin:4px 0 0">'+esc(t[0])+'</p>'+
-'<div class="row" style="justify-content:flex-start"><button class="pri" id="fc">Luyện thẻ chủ đề này</button><button id="all">Nghe cả danh sách</button></div>'+
-'<ul class="wl">'+list.map(w=>'<li class="'+(P.weak.includes(w.k)?'weak':'')+'"><button class="sp" data-say="'+esc(w.k)+'" aria-label="Nghe '+esc(w.k)+'">Nghe</button><span class="k kr">'+esc(w.k)+'</span><span class="m">'+esc(w.v)+(w.h?'<small>'+esc(w.h)+'</small>':'')+'</span></li>').join('')+'</ul>';
-bindSay(S());$('back').onclick=vocabView;$('fc').onclick=()=>flash(shuf(list),t[0],()=>topicView(i));
+function vocabView(){head();
+A().innerHTML='<div class="sec"><h3>Từ vựng theo chủ đề</h3><span>'+T.length+' chủ đề · '+ALL.length+' từ</span></div><div class="topics">'+T.map((t,i)=>{const n=t[2].length,d=t[2].filter(w=>seenIdx(w[0])<P.ptr&&!P.weak.includes(w[0])).length;
+return '<button class="topic '+hue(i)+'" data-t="'+i+'"><span class="ic">'+ico('t'+i)+'</span><span><b>'+esc(t[0])+'</b><small><span class="lv'+(t[1]===2?' l2':'')+'">Sơ cấp '+t[1]+'</span><span>'+d+'/'+n+'</span></small><span class="mini" style="display:block"><i style="width:'+Math.round(d/n*100)+'%"></i></span></span></button>'}).join('')+'</div>';
+A().querySelectorAll('.topic').forEach(b=>b.onclick=()=>topicView(+b.dataset.t))}
+function topicView(i){const t=T[i];const list=ALL.filter(w=>w.t===i);head();
+panel(t[0],'Sơ cấp '+t[1]+' · '+list.length+' từ · bấm thẻ để nghe','t'+i,hue(i),vocabView);
+S().innerHTML='<div class="row" style="justify-content:flex-start;margin-top:0"><button class="pri" id="fc">'+ico('flip')+' Luyện thẻ chủ đề này</button><button id="all">'+ico('spk')+' Nghe cả danh sách</button></div>'+
+'<div class="words">'+list.map(w=>'<button class="word'+(P.weak.includes(w.k)?' weak':'')+'" data-say="'+esc(w.k)+'" aria-label="Nghe '+esc(w.k)+'"><span class="sp">'+ico('spk')+'</span><span class="k kr">'+esc(w.k)+'</span><span class="m">'+esc(w.v)+'</span>'+(w.h?'<span class="h">'+esc(w.h)+'</span>':'')+'</button>').join('')+'</div>';
+bindSay(S());$('fc').onclick=()=>{panel(t[0],'Luyện thẻ','t'+i,hue(i),()=>topicView(i));flash(shuf(list),()=>topicView(i))};
 $('all').onclick=()=>{try{speechSynthesis.cancel();list.forEach(w=>{const u=new SpeechSynthesisUtterance(w.k);u.lang='ko-KR';u.rate=rate;if(voice)u.voice=voice;speechSynthesis.speak(u)})}catch(e){}}}
 
-function grammarView(){head();tabs();
-S().innerHTML='<div class="meta"><span>'+G.length+' điểm ngữ pháp sơ cấp</span><span>Bấm để mở, có ví dụ và bài luyện</span></div><div class="gl">'+G.map((g,i)=>'<details data-g="'+i+'"><summary><span class="n">'+(i+1)+'</span><span><span class="pt kr">'+esc(g[1])+'</span><br><span class="mn">'+esc(g[2])+'</span></span></summary><div class="body"></div></details>').join('')+'</div>';
-S().querySelectorAll('details').forEach(d=>d.ontoggle=()=>{if(!d.open)return;const b=d.querySelector('.body');if(b.dataset.ok)return;b.dataset.ok=1;const g=G[+d.dataset.g];b.innerHTML=gHTML(g,+d.dataset.g)+'<div class="qq"></div>';bindSay(b);gQuiz(b.querySelector('.qq'),g,null)})}
+let gf=0;
+function grammarView(){head();
+A().innerHTML='<div class="sec"><h3>Ngữ pháp sơ cấp</h3><span>'+G.length+' điểm · bấm để mở</span></div><div class="filters">'+['Tất cả','Sơ cấp 1','Sơ cấp 2'].map((f,i)=>'<button data-f="'+i+'" class="'+(gf===i?'on':'')+'">'+f+'</button>').join('')+'</div><div class="gl">'+
+G.map((g,i)=>gf&&g[0]!==gf?'':'<details class="'+hue(g[0]===1?0:4)+'" data-g="'+i+'"><summary><span class="num">'+(i+1)+'</span><span><span class="pt kr">'+esc(g[1])+'</span><span class="mn">'+esc(g[2])+'</span></span><span class="lv'+(g[0]===2?' l2':'')+'">SC '+g[0]+'</span></summary><div class="body"></div></details>').join('')+'</div>';
+A().querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{gf=+b.dataset.f;grammarView()});
+A().querySelectorAll('details').forEach(d=>d.ontoggle=()=>{if(!d.open)return;const b=d.querySelector('.body');if(b.dataset.ok)return;b.dataset.ok=1;const g=G[+d.dataset.g];b.innerHTML=gHTML(g,+d.dataset.g)+'<div class="qq"></div>';bindSay(b);gQuiz(b.querySelector('.qq'),g,null)})}
 
-function route(){const h=location.hash.slice(1);view=['tu-vung','ngu-phap'].includes(h)?h:'hom-nay';
-if(view==='tu-vung')vocabView();else if(view==='ngu-phap')grammarView();else daily()}
+function route(){try{speechSynthesis.cancel()}catch(e){}const h=location.hash.slice(1);view=['tu-vung','ngu-phap'].includes(h)?h:'hom-nay';
+if(view==='tu-vung')vocabView();else if(view==='ngu-phap')grammarView();else home()}
 window.addEventListener('hashchange',route);
-$('reset').onclick=()=>{P.done=[];save();step=0;location.hash='hom-nay';route()};
+$('reset').onclick=()=>{P.done=[];save();if(location.hash==='#hom-nay'||!location.hash)route();else location.hash='hom-nay'};
 route();
 }
 </script>
